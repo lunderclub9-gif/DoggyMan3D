@@ -12,8 +12,8 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: SEMPA
-  productName: DoggyMan3D
+  companyName: LUNDER
+  productName: DRAGONFALL
   defaultCursor: {fileID: 2800000, guid: c0b55e16840fbb642b2d8836c473dc39, type: 3}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
@@ -172,8 +172,8 @@ PlayerSettings:
   androidMaxAspectRatio: 2.1
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.UnityTechnologies.StarterAssetsThirdPerson
-    Standalone: com.Unity-Technologies.Third-Person
+    Android: com.lunderclub.dragonfall
+    Standalone: com.lunderclub.dragonfall
   buildNumber:
     Standalone: 0
     VisionOS: 0
