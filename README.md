@@ -3,7 +3,7 @@
 
 A third-person, offline single-player action RPG rebrand of the original Doggy Man 3D Unity project.
 
-> **Project status:** This commit updates public-facing project documentation only. The Unity executable identity, title screens, logos, in-game text and store assets still require implementation and verification in Unity before a public release.
+> **Project status:** The Unity Player Product Name is now set to DRAGONFALL in ProjectSettings. This does not yet replace title screens, logos, in-game text, the publisher identity, platform application identifiers or store assets. A Unity build and runtime verification are still required.
 
 ## About
 
