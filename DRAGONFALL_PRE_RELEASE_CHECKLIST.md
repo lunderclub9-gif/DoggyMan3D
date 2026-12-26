@@ -5,9 +5,12 @@ This checklist separates the documentation rebrand from changes that must be mad
 ## Unity identity and presentation
 
 - [x] Set Player > Product Name to DRAGONFALL in the shared Unity PlayerSettings asset (all build targets use this project setting).
+- [x] Set publisher display name to LUNDER and set Android/Standalone application identifiers to com.lunderclub.dragonfall.
 - [ ] Set the developer/company display name to the publisher's chosen legal or trading name.
 - [ ] Create and apply an original game icon and splash-screen artwork.
-- [ ] Replace the title screen, menu logo, loading screens, pause screen and end screens.
+- [x] Replace the main-menu title and About text with DRAGONFALL branding while retaining original SEMPA attribution.
+- [x] Replace the credits-page game title and intro-cinematic title with DRAGONFALL while retaining creator credits.
+- [ ] Replace the title/menu logo artwork, splash logo, loading screens, pause screen and end screens.
 - [ ] Search all scenes, prefabs, ScriptableObjects, localization/text assets and scripts for the old game title and replace only player-facing branding.
 - [ ] Update Windows executable/build folder names and application metadata.
 - [ ] Preserve gameplay, six-level progression, scenes, prefabs, controls, inventory, cinematics and save/load behavior.
@@ -43,4 +46,4 @@ This checklist separates the documentation rebrand from changes that must be mad
 
 ## Current status
 
-The Unity Player Product Name was changed to DRAGONFALL in ProjectSettings.asset. This is not a complete visual rebrand: title/menu artwork, splash logos, publisher metadata, platform application identifiers, in-game text and executable output still require review and testing in the matching Unity Editor.
+The Unity Player Product Name, LUNDER publisher display name and Android/Standalone application identifiers were updated. Main-menu title/About text, credits title and intro-cinematic title were rebranded while preserving original SEMPA attribution. Logo/icon artwork, splash artwork, remaining in-game branding and executable output still require review and testing in the matching Unity Editor. No build or runtime test has been run.
