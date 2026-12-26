@@ -5546,7 +5546,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: DOGGY MAN
+  m_text: DRAGONFALL
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7825,7 +7825,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: DOGGY MAN
+  m_text: DRAGONFALL
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -12242,12 +12242,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Doggy Man stands as an engaging offline single-player RPG, born from the
-    collaborative efforts of Martin Kr\u010Dma, Eli\u0161ka Obadalova, and Pavel
-    \u0160ev\u010Dik during their university project. This open-source game invites
-    players to conquer foes, progressively navigating through challenges to reach
-    new milestones. Immerse yourself in a world crafted by these talented creators
-    and experience the thrill of exploration and victory."
+  m_text: "DRAGONFALL is an offline single-player action RPG. Fight through six\n    dangerous levels, manage your health and stamina, gather useful items, overcome\n    deadly traps and enemies, and face the dragon. This project is based on the\n    original Doggy Man 3D game created by the SEMPA team."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -12699,12 +12694,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Doggy Man stands as an engaging offline single-player RPG, born from the
-    collaborative efforts of Martin Kr\u010Dma, Eli\u0161ka Obadalova, and Pavel
-    \u0160ev\u010Dik during their university project. This open-source game invites
-    players to conquer foes, progressively navigating through challenges to reach
-    new milestones. Immerse yourself in a world crafted by these talented creators
-    and experience the thrill of exploration and victory."
+  m_text: "DRAGONFALL is an offline single-player action RPG. Fight through six\n    dangerous levels, manage your health and stamina, gather useful items, overcome\n    deadly traps and enemies, and face the dragon. This project is based on the\n    original Doggy Man 3D game created by the SEMPA team."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
