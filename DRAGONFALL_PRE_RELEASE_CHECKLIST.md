@@ -4,7 +4,7 @@ This checklist separates the documentation rebrand from changes that must be mad
 
 ## Unity identity and presentation
 
-- [ ] Set Player > Product Name to DRAGONFALL for every intended build target.
+- [x] Set Player > Product Name to DRAGONFALL in the shared Unity PlayerSettings asset (all build targets use this project setting).
 - [ ] Set the developer/company display name to the publisher's chosen legal or trading name.
 - [ ] Create and apply an original game icon and splash-screen artwork.
 - [ ] Replace the title screen, menu logo, loading screens, pause screen and end screens.
@@ -43,4 +43,4 @@ This checklist separates the documentation rebrand from changes that must be mad
 
 ## Current status
 
-The accompanying README change is documentation-only. It does not change Unity PlayerSettings, game scenes, title/menu artwork, executable metadata or any assets. Those changes require inspection and testing of the Unity project files in an environment with the matching Unity Editor installed.
+The Unity Player Product Name was changed to DRAGONFALL in ProjectSettings.asset. This is not a complete visual rebrand: title/menu artwork, splash logos, publisher metadata, platform application identifiers, in-game text and executable output still require review and testing in the matching Unity Editor.
